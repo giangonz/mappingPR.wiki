@@ -16,4 +16,4 @@ We reviewed @AEEONLINE twitter account and found 52 as the average number of rep
 
 We will create a data layer to “zillow in” on the power restoration process with granularity.
 
-http://giangonz.com/wp-content/uploads/2018/01/Screen-Shot-2018-01-01-at-11.29.54-PM.png
+![](http://giangonz.com/wp-content/uploads/2018/01/Screen-Shot-2018-01-01-at-11.29.54-PM.png)
